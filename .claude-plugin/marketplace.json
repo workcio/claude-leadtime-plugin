@@ -1,7 +1,7 @@
 {
   "name": "leadtime",
   "description": "Leadtime plugins for Claude Cowork and Claude Code, including workspace onboarding and coaching.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "owner": {
     "name": "Leadtime Labs GmbH",
     "email": "support@leadtime.app"
@@ -11,7 +11,7 @@
       "name": "leadtime",
       "displayName": "Leadtime",
       "description": "Work with Leadtime tasks, projects, workspace data, guided onboarding, and ongoing workspace coaching.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "source": "./plugins/leadtime",
       "category": "Productivity",
       "tags": [
