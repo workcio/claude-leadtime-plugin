@@ -25,9 +25,9 @@ Personal access tokens are only for users building scripts, automations, or exte
 From the Leadtime monorepo root:
 
 ```bash
-npx nx lint claude-leadtime-plugin
-npx nx build claude-leadtime-plugin
-CLAUDE_PLUGIN_SYNC_DRY_RUN=true npx nx run claude-leadtime-plugin:integration-sync
+pnpm nx lint claude-leadtime-plugin
+pnpm nx build claude-leadtime-plugin
+CLAUDE_PLUGIN_SYNC_DRY_RUN=true pnpm nx run claude-leadtime-plugin:integration-sync
 ```
 
 The lint target also runs Anthropic's validator when the Claude CLI is installed:
@@ -41,7 +41,7 @@ claude plugin validate libs/integrations/claude-leadtime-plugin --strict
 The deploy workflow runs this only when the project is affected:
 
 ```bash
-npx nx affected --target=integration-sync
+pnpm nx affected --target=integration-sync
 ```
 
 The sync script publishes the generated artifact to:
